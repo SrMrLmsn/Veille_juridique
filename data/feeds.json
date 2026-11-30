@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:08:54.986438+00:00",
+  "updated": "2026-11-30T10:19:49.114474+00:00",
   "sources_meta": {
     "cnil": {
       "name": "CNIL",
@@ -303,7 +303,7 @@
       "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
       "link": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
       "date": "2026-11-20T12:00:00+00:00",
-      "summary": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 3 décembre 2026.",
+      "summary": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 31 décembre 2026.",
       "source_id": "cnil",
       "source_name": "CNIL"
     },
