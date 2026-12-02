@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:47:40.369921+00:00",
+  "updated": "2026-12-02T12:55:42.725474+00:00",
   "sources_meta": {
     "cnil": {
       "name": "CNIL",
@@ -27,6 +27,22 @@
     }
   },
   "items": [
+    {
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "2026-12-02T08:58:00+00:00",
+      "summary": "<span>EU ban on AI ‘nudification' apps starts to apply</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-12-02T09:58:00+01:00\" title=\"Wednesday, December 2, 2026 - 09:58\">Wed, 12/02/2026 - 09:58</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumbnail-media ecl-u-type-m c",
+      "source_id": "commission",
+      "source_name": "Commission européenne"
+    },
+    {
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "2026-12-02T01:00:00+00:00",
+      "summary": "<span>Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-12-02T02:00:00+01:00\" title=\"Wednesday, December 2, 2026",
+      "source_id": "commission",
+      "source_name": "Commission européenne"
+    },
     {
       "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
       "link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
@@ -64,6 +80,46 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
       "date": "2026-11-27T00:00:00+00:00",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
+      "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
+      "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
       "source_id": "anssi",
       "source_name": "ANSSI"
     },
@@ -148,14 +204,6 @@
       "source_name": "Commission européenne"
     },
     {
-      "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-      "date": "2026-11-25T00:00:00+00:00",
-      "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
       "date": "2026-11-25T00:00:00+00:00",
@@ -226,46 +274,6 @@
       "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&amp;nbsp;?",
       "source_id": "cnil",
       "source_name": "CNIL"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "date": "2026-11-24T00:00:00+00:00",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "date": "2026-11-24T00:00:00+00:00",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
-      "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-      "date": "2026-11-24T00:00:00+00:00",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
-      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "date": "2026-11-24T00:00:00+00:00",
-      "summary": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "date": "2026-11-24T00:00:00+00:00",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
     },
     {
       "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
@@ -452,20 +460,12 @@
       "source_name": "Commission européenne"
     },
     {
-      "title": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-      "link": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-      "date": "2026-11-03T10:49:00+00:00",
-      "summary": "<span>Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-03T11:49:00+01:00\" title=\"Tuesday, November 3, 2026 - 1",
-      "source_id": "commission",
-      "source_name": "Commission européenne"
-    },
-    {
-      "title": "Web Summit 2026",
-      "link": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
-      "date": "2026-11-03T10:13:35+00:00",
-      "summary": "<span>Web Summit 2026</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-03T11:13:35+01:00\" title=\"Tuesday, November 3, 2026 - 11:13\">Tue, 11/03/2026 - 11:13</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumbnail-media ecl-u-type-m cnt-content-wrapper\">",
-      "source_id": "commission",
-      "source_name": "Commission européenne"
+      "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "date": "2026-10-12T00:00:00+00:00",
+      "summary": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une interface de gestion sur Internet est contraire aux bonnes pratiques.",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
     }
   ]
 }
