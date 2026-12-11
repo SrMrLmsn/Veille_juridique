@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:04:05.304085+00:00",
+  "updated": "2026-12-11T11:41:54.641031+00:00",
   "sources_meta": {
     "cnil": {
       "name": "CNIL",
@@ -27,6 +27,14 @@
     }
   },
   "items": [
+    {
+      "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "date": "2026-12-11T12:00:00+00:00",
+      "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si l’article 22 du RGPD",
+      "source_id": "cnil",
+      "source_name": "CNIL"
+    },
     {
       "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
       "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
@@ -188,6 +196,14 @@
       "source_name": "ANSSI"
     },
     {
+      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "2026-12-09T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+      "source_id": "anssi",
+      "source_name": "ANSSI"
+    },
+    {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "link": "https://www.cnil.fr/fr/paname",
       "date": "2026-12-08T12:00:00+00:00",
@@ -216,14 +232,6 @@
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
       "date": "2026-12-08T00:00:00+00:00",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "source_id": "anssi",
-      "source_name": "ANSSI"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-      "date": "2026-12-08T00:00:00+00:00",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
       "source_id": "anssi",
       "source_name": "ANSSI"
     },
@@ -352,14 +360,6 @@
       "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
       "date": "2026-11-24T12:00:00+00:00",
       "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&amp;nbsp;?",
-      "source_id": "cnil",
-      "source_name": "CNIL"
-    },
-    {
-      "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-      "link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-      "date": "2026-11-23T12:00:00+00:00",
-      "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&amp;nbsp;: «&amp;nbsp;Comment je sécurise mes données personnelles en ligne&amp;nbsp;?&amp;nbsp;».",
       "source_id": "cnil",
       "source_name": "CNIL"
     },
