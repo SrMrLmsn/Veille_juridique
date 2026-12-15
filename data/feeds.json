@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:08:26.723321+00:00",
+  "updated": "2026-12-15T12:55:48.773488+00:00",
   "sources_meta": {
     "cnil": {
       "name": "CNIL",
@@ -27,6 +27,14 @@
     }
   },
   "items": [
+    {
+      "title": "Rapport social unique",
+      "link": "https://www.cnil.fr/fr/rapport-social-unique",
+      "date": "2026-12-15T12:00:00+00:00",
+      "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+      "source_id": "cnil",
+      "source_name": "CNIL"
+    },
     {
       "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
       "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
@@ -328,14 +336,6 @@
       "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
       "date": "2026-11-27T12:00:00+00:00",
       "summary": "Avec la publication du guide «&amp;nbsp;IA en contexte de soins&amp;nbsp;: accompagner le bon usage&amp;nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.",
-      "source_id": "cnil",
-      "source_name": "CNIL"
-    },
-    {
-      "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-      "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-      "date": "2026-11-26T12:00:00+00:00",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
       "source_id": "cnil",
       "source_name": "CNIL"
     },
