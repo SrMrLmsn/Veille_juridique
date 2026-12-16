@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:55:48.773488+00:00",
+  "updated": "2026-12-16T06:22:28.684517+00:00",
   "sources_meta": {
     "cnil": {
       "name": "CNIL",
@@ -34,6 +34,14 @@
       "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
       "source_id": "cnil",
       "source_name": "CNIL"
+    },
+    {
+      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+      "link": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+      "date": "2026-12-15T12:00:00+00:00",
+      "summary": "<div class=\"heading-wrapper\"><h2 id=\"background-information\">Background information</h2><ul><li>Date of final decision: 20/10/2026</li><li>National case</li><li>Controller: Natural person</li><li>Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparen",
+      "source_id": "edpb",
+      "source_name": "EDPB"
     },
     {
       "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
@@ -450,14 +458,6 @@
       "summary": "<span>Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-16T13:43:00+01:00\" title=\"Monday, November 16, 2026 - 13:43\">Mon, 11/16/2026 - 13:43</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumb",
       "source_id": "commission",
       "source_name": "Commission européenne"
-    },
-    {
-      "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
-      "link": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
-      "date": "2026-11-13T12:00:00+00:00",
-      "summary": "<p>Brussels 13 November – At its latest plenary, the EDPB adopted a <a href=\"https://www.edpb.europa.eu/documents/statement/statement-32026-on-use-of-other-model-clauses_en\"><strong><u>statement on the use of other models of contractual clauses for onward transfers of personal data</u></strong></a><",
-      "source_id": "edpb",
-      "source_name": "EDPB"
     },
     {
       "title": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect",
